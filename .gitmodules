@@ -1,0 +1,9 @@
+[submodule "noshi-back"]
+	path = noshi-back
+	url = git@github.com:linhphandk/noshi-back.git
+[submodule "noshi-front"]
+	path = noshi-front
+	url = git@github.com:linhphandk/noshi-front.git
+[submodule "moshi-frontpage"]
+	path = moshi-frontpage
+	url = git@github.com:linhphandk/moshi-frontpage.git
